@@ -40,6 +40,20 @@ I enjoy solving algorithmic problems and translating system design concepts into
 </div>
 
 ---
+<h2 align="center">📊 Coding Activity</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <b>LeetCode</b><br><br>
+      <img src="https://leetcard.jacoblin.cool/sehrawat_miki?ext=heatmap" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <b>Codeforces</b><br><br>
+      <img src="https://codeforces-readme-stats.vercel.app/api/card?username=sehrawat_miki&theme=tokyonight" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ## 🧠 Competitive Programming
 
